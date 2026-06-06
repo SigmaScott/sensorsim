@@ -1,0 +1,84 @@
+mqtt:
+  host: 192.168.128.118
+  port: 1883
+  username: null
+  password: null
+device:
+  id: cham-1
+  web_port: 8080
+channels:
+- pin: 1
+  type: inadc
+  name: Battery
+  unit_label: Voltage
+  min_value: 0.0
+  max_value: 14.4
+  default_value: 12.2
+  widget_style: slider
+  state_0_label: 'Off'
+  state_1_label: 'On'
+  state_0_color: '#3f4956'
+  state_1_color: '#22d3a3'
+  state_0_lit: false
+  state_1_lit: true
+- pin: 2
+  type: in
+  name: Door
+  unit_label: null
+  min_value: null
+  max_value: null
+  default_value: 0
+  widget_style: slider
+  state_0_label: Closed
+  state_1_label: Open
+  state_0_color: '#22d3a2'
+  state_1_color: '#e30000'
+  state_0_lit: true
+  state_1_lit: true
+- pin: 3
+  type: inadc
+  name: Battery
+  unit_label: Current
+  min_value: 0.0
+  max_value: 100.0
+  default_value: 0.0
+  widget_style: slider
+  state_0_label: 'Off'
+  state_1_label: 'On'
+  state_0_color: '#3f4956'
+  state_1_color: '#22d3a3'
+  state_0_lit: false
+  state_1_lit: true
+- pin: 18
+  type: in
+  name: Alarm Armed
+  unit_label: null
+  min_value: null
+  max_value: null
+  default_value: 1
+  widget_style: slider
+  state_0_label: 'Off'
+  state_1_label: 'On'
+  state_0_color: '#ff0000'
+  state_1_color: '#22d3a3'
+  state_0_lit: true
+  state_1_lit: true
+layout_order:
+- 1
+- 3
+- 2
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SensorSim</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>
+          <h1>SensorSim</h1>
+          <p>VirtualChameleon input studio</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="status-pill" id="mqttStatusPill">
+          <span class="dot" id="mqttDot"></span>
+          <span id="mqttStatusText">MQTT: disconnected</span>
+        </div>
+        <label class="online-toggle">
+          <span>Device</span>
+          <input type="checkbox" id="onlineToggle" />
+          <span id="onlineLabel">Offline</span>
+        </label>
+        <button id="settingsBtn" class="icon-btn" title="Settings">⚙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid" id="channelGrid" aria-label="Sensor channels"></section>
+    </main>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop">
+      <div class="modal" id="modalPanel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-header">
+          <h2 id="modalTitle">Configure Pin</h2>
+          <button id="modalClose" class="icon-btn" title="Close">✕</button>
+        </div>
+        <form id="channelForm" class="modal-body"></form>
+        <div class="modal-footer">
+          <button id="resetDefaultBtn" class="subtle-btn" type="button">Default</button>
+          <button id="deleteBtn" class="danger-btn" type="button">Unconfigure</button>
+          <button id="saveBtn" class="primary-btn" type="button">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="settings-panel hidden" id="settingsPanel">
+      <h3>Connection Settings</h3>
+      <form id="settingsForm">
+        <div class="field-group">
+          <label>MQTT Host <input name="host" type="text" /></label>
+          <label>MQTT Port <input name="port" type="number" min="1" max="65535" /></label>
+          <label>Username <input name="username" type="text" /></label>
+          <label>Password <input name="password" type="password" /></label>
+        </div>
+        <div class="field-group">
+          <label>Device ID <input name="device_id" type="text" /></label>
+          <label>Web Port <input name="web_port" type="number" disabled /></label>
+        </div>
+        <div class="settings-actions">
+          <button type="button" class="subtle-btn" id="settingsCancel">Cancel</button>
+          <button type="button" class="primary-btn" id="settingsSave">Save</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+  </html>

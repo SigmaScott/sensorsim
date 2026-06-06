@@ -1,0 +1,21 @@
+{
+  "include": ["src"],
+  "venvPath": ".",
+  "venv": ".venv311",
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "off",
+  "reportMissingImports": false,
+  "reportUnusedImport": false,
+  "reportUnusedFunction": false,
+  "reportUnusedParameter": false,
+  "reportPrivateUsage": false,
+  "reportUnknownVariableType": false,
+  "reportUnknownParameterType": false,
+  "reportUnknownMemberType": false,
+  "reportUnknownArgumentType": false,
+  "reportUnknownLambdaType": false,
+  "reportUnknownReturnType": false,
+  "reportUntypedFunctionDecorator": false,
+  "reportUnusedCallResult": false,
+  "reportAny": false
+}
